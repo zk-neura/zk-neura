@@ -66,7 +66,6 @@ All records remain local to the user, and every action generates a verifiable Ze
 ---
 
 ## Key Repositories  
-*(pin these on the organization/account)*
 
 - [`zkneura-dapp`](https://github.com/zk-neura/zkneura-dapp) – Main ZK-Neura dApp  
 - `zkneura-proof-registry` *(planned)* – On-chain proof registry  
